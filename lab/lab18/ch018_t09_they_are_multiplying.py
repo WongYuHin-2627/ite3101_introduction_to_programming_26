@@ -1,6 +1,7 @@
 class Animal(object):
     """Makes cute animals."""
     is_alive = True
+    health = "good"
 
     def __init__(self, name: str, age: int):
         self.name = name
@@ -11,5 +12,10 @@ class Animal(object):
         print(self.age)
 
 
-hippo = Animal("Peter", 10)
-hippo.description()
+zebra = Animal("Jeffrey", 2)
+giraffe = Animal("Bruce", 1)
+panda = Animal("Chad", 7)
+
+print(zebra.health)
+print(giraffe.health)
+print(panda.health)
