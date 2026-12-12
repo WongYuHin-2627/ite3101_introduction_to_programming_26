@@ -1,9 +1,6 @@
 from typing import List
 
 # The following 3 lines of codes are for UnitTest and you don't need them for your real applications!
-global grades
-global grades_sum
-global grades_average
 
 grades = [100, 100, 90, 40, 80, 100, 85, 70, 90, 65, 90, 85, 50.5]
 
@@ -18,6 +15,4 @@ def grades_sum(scores: List[float]) -> float:
 def grades_average(grades_input: List[float]) -> float:
     sum_of_grades = grades_sum(grades_input)
     return sum_of_grades / float(len(grades_input))
-
-
 print(grades_average(grades))
